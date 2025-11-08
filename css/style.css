@@ -1,0 +1,137 @@
+body {
+  background-color: #1e202b;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+  margin: 0;
+}
+
+
+
+
+section.home,
+.showWeather {
+  flex: 1; 
+}
+
+
+.navbar {
+  background-color: #1e202b !important;
+}
+.site-description {
+  font-size: 10px;
+}
+
+.navbar .active {
+  color: #0ea7e3 !important;
+  border: 1px solid #0ea7e3;
+  border-radius: 20px;
+}
+.navbar .nav-link:hover {
+  color: #0ea7e3 !important;
+  border: 1px solid #0ea7e3;
+  border-radius: 20px;
+}
+#searchInput {
+  background-color: #1e202b;
+  color: white;
+}
+
+.home {
+  width: 100%;
+  height: 80vh;
+  background-image: url(../images/banner.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.showWeather .card {
+  background-color: #323544;
+  color: #bfc1c8;
+}
+.showWeather .card .card-text {
+  color: white;
+  font-size: 80px;
+}
+
+.showWeather .card .custom {
+  color: #009ad8;
+}
+.cityInput {
+  position: relative;
+}
+.cityInput .btn {
+  background-color: #009ad8;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 30px;
+  position: absolute;
+  top: 50%;
+  left: 92.5%;
+  transform: translateY(-50%);
+}
+
+/* الفوتر */
+footer {
+  background-color: #1e202b;
+  padding: 30px 0;
+  color: white;
+}
+
+/* Input البحث داخل الفوتر */
+footer .footerInput {
+  position: relative;
+  max-width: 100%;
+}
+
+footer .footerInput input {
+  background-color: #323544;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  width: 100%;
+  font-size: 16px;
+  outline: none;
+}
+
+
+footer .footerBtn {
+  position: absolute;
+  top: 50%;
+  right: 0%;
+  transform: translateY(-50%);
+  background-color: #009ad8;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 30px;
+  border: none;
+  cursor: pointer;
+}
+
+footer .footerBtn:hover {
+  background-color: #007bb5;
+}
+
+footer .footer-icon {
+  text-align: center;
+}
+
+footer .footer-icon a {
+  color: #009ad8;
+  margin: 0 10px;
+  padding:  10px;
+  border-radius: 50%;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+footer .footer-icon a:hover {
+  color: white;
+  background-color:#007bb5 ;
+}
+
+footer p{
+  color:#bfc1c8 ;
+}

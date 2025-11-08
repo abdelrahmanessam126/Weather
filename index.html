@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg text-light navbar-dark py-4">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="./images/logo@2x.png"
+            alt="Logo"
+            class="me-2"
+            style="height: 50px"
+          />
+          <div class="logo-type">
+            <h5 class="site-title m-0">Weather</h5>
+            <small class="site-description m-0">tagline goes here</small>
+          </div>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active mx-1 px-4" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-1 px-4" href="#">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-1 px-4" href="#">Live Camera</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-1 px-4" href="#">Photos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-1 px-4" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="home my-3">
+      <div class="container">
+        <div class="cityInput">
+          <input
+            class="w-100 mx-auto p-2 rounded-5 my-5"
+            type="text"
+            id="searchInput"
+            placeholder="Find Your Location..."
+          />
+          <button class="btn">Find</button>
+        </div>
+
+        <div class="showWeather">
+          <div class="row g-4" id="rowData"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8">
+            <div class="footerInput position-relative w-100 mx-auto">
+              <input
+                class="w-100 p-2 rounded-5"
+                type="text"
+                id="footerInput"
+                placeholder="Find Your Location..."
+              />
+              <button class="btn footerBtn">Find</button>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="footer-icon">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-google"></i></a>
+              <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+          </div>
+        </div>
+        <p class="text-center pt-5">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+      </div>
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
